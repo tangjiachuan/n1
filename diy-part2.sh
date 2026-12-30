@@ -23,3 +23,4 @@ make defconfig
 
 
 # apk add --allow-untrusted /tmp/插件名称.apk
+# immortalwrt-install
