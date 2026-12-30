@@ -20,3 +20,6 @@ done
 
 # 4. 刷新依赖树（自动将所需依赖库和 kmod 驱动一并设为 =m）
 make defconfig
+
+
+# apk add --allow-untrusted /tmp/插件名称.apk
